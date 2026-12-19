@@ -1,4 +1,4 @@
-# 「12月12日」最高速度22.4M/S，2026年V2ray节点/Shadowrocket节点/Singbox节点/SSR节点/Clash节点每天更新免费节点订阅地址分享  更新时间 2026-12-12 10:26:32
+# 「12月19日」最高速度18.8M/S，2026年Shadowrocket节点/V2ray节点/Clash节点/SSR节点/Singbox节点每天更新免费节点订阅地址分享  更新时间 2026-12-19 09:59:59
 所有免费clash节点都爬取自网络，请勿用于非法用途 。节点地址：<a href="https://stashnode.github.io" target="_blank">点击跳转</a>
 
 ## clash使用教程：
@@ -9,23 +9,23 @@
 
 ### 免费Clash节点订阅链接
 
-- https://stashnode.github.io/uploads/2026/12/0-20261212.yaml
-- https://stashnode.github.io/uploads/2026/12/1-20261212.yaml
-- https://stashnode.github.io/uploads/2026/12/2-20261212.yaml
-- https://stashnode.github.io/uploads/2026/12/3-20261212.yaml
-- https://stashnode.github.io/uploads/2026/12/4-20261212.yaml
+- https://stashnode.github.io/uploads/2026/12/0-20261219.yaml
+- https://stashnode.github.io/uploads/2026/12/1-20261219.yaml
+- https://stashnode.github.io/uploads/2026/12/2-20261219.yaml
+- https://stashnode.github.io/uploads/2026/12/3-20261219.yaml
+- https://stashnode.github.io/uploads/2026/12/4-20261219.yaml
 
 ### 免费V2ray节点订阅链接
 
-- https://stashnode.github.io/uploads/2026/12/0-20261212.txt
-- https://stashnode.github.io/uploads/2026/12/1-20261212.txt
-- https://stashnode.github.io/uploads/2026/12/2-20261212.txt
-- https://stashnode.github.io/uploads/2026/12/3-20261212.txt
-- https://stashnode.github.io/uploads/2026/12/4-20261212.txt
+- https://stashnode.github.io/uploads/2026/12/0-20261219.txt
+- https://stashnode.github.io/uploads/2026/12/1-20261219.txt
+- https://stashnode.github.io/uploads/2026/12/2-20261219.txt
+- https://stashnode.github.io/uploads/2026/12/3-20261219.txt
+- https://stashnode.github.io/uploads/2026/12/4-20261219.txt
 
 ### 免费Sing-box节点订阅链接
 
-- https://stashnode.github.io/uploads/2026/12/20261212.json
+- https://stashnode.github.io/uploads/2026/12/20261219.json
 
 ## 更多Clash节点订阅 ：
 
